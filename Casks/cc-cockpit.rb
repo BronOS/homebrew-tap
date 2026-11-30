@@ -1,6 +1,6 @@
 cask "cc-cockpit" do
-  version "0.28.1"
-  sha256 "5e1b59d296c8b1a09e0fc763c0960f4f4057b2c7c77440ac2c5a2c5c18245499"
+  version "0.29.0"
+  sha256 "c093d52992d0687d528bee9f53073224e2fff811ed5fb9cbbd47a48aff3f61d6"
 
   url "https://github.com/BronOS/cc-cockpit/releases/download/v#{version}/cc-cockpit-#{version}-mac-arm64.dmg"
   name "cc-cockpit"
