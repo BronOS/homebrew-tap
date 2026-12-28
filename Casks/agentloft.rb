@@ -1,6 +1,6 @@
 cask "agentloft" do
-  version "0.2.0"
-  sha256 "db5911d7b989b0910eff0f45fe9eed67f821148544c0c059deb0ad3b72410a96"
+  version "0.3.0"
+  sha256 "69baa1903914aa61b3b60f583249d5abbb4a77343d13146a830d35c336295edd"
 
   url "https://github.com/BronOS/agentloft/releases/download/v#{version}/agentloft-#{version}-mac-arm64.dmg"
   name "agentloft"
@@ -8,7 +8,7 @@ cask "agentloft" do
   homepage "https://github.com/BronOS/agentloft"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "agentloft.app"
   binary "#{appdir}/agentloft.app/Contents/Resources/agentloft/aloft"
