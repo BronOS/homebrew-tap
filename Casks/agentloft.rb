@@ -1,6 +1,6 @@
 cask "agentloft" do
-  version "0.3.0"
-  sha256 "69baa1903914aa61b3b60f583249d5abbb4a77343d13146a830d35c336295edd"
+  version "0.4.0"
+  sha256 "7e2efaf0c6b93577faa85de48d695736a60a283f46333433db3c7e901c933b9b"
 
   url "https://github.com/BronOS/agentloft/releases/download/v#{version}/agentloft-#{version}-mac-arm64.dmg"
   name "agentloft"
