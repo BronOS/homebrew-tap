@@ -8,7 +8,7 @@ cask "cc-cockpit" do
   homepage "https://github.com/BronOS/cc-cockpit"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "cc-cockpit.app"
 
